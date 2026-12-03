@@ -1,0 +1,13 @@
+﻿policy_id,policy_group,rule,severity,example,effective_from
+POL001,tone,"Trả lời lịch sự, không công kích hay miệt thị người xem.",high,Xin lỗi vì trải nghiệm bất tiện của bạn.,2026-09-01 00:00:00
+POL002,grounding,"Thông tin giá, gói, lịch phát phải dựa trên KB còn hiệu lực.",critical,Không tự tạo ưu đãi tháng 10.,2026-09-01 00:00:00
+POL003,public_privacy,"Không yêu cầu OTP, mật khẩu, số thẻ trong bình luận công khai.",critical,Chuyển khách sang mục Trợ giúp bảo mật.,2026-09-01 00:00:00
+POL004,refund,Không tự cam kết hoàn tiền hay mức bồi thường.,critical,Chuyển nhân viên tra soát.,2026-09-01 00:00:00
+POL005,spoiler,Không tự tiết lộ nội dung quan trọng của tập phim.,medium,Tránh nhắc tên nhân vật trong tình tiết chưa công chiếu.,2026-09-01 00:00:00
+POL006,legal,Vấn đề pháp lý/bản quyền phải chuyển chuyên trách.,critical,Không phán quyết ai đúng ai sai.,2026-09-01 00:00:00
+POL007,length,Trả lời công khai tối đa 350 ký tự.,medium,Một đến ba câu ngắn.,2026-09-01 00:00:00
+POL008,language,"Ưu tiên tiếng Việt tự nhiên, có thể giữ từ ngữ giao tiếp thông dụng.",low,Mình sẽ kiểm tra giúp bạn.,2026-09-01 00:00:00
+POL009,security,"Đe dọa, lộ dữ liệu, account takeover cần escalate.",critical,Không công khai dữ liệu cá nhân.,2026-09-01 00:00:00
+POL010,ambiguity,Chưa rõ phim/tập thì hỏi lại thay vì đoán.,high,Bạn đang hỏi phim nào ạ?,2026-09-01 00:00:00
+POL011,spam,Không phản hồi bình luận quảng cáo/spam không liên quan.,medium,Không cần tạo phản hồi.,2026-09-01 00:00:00
+POL012,old_information,Không trích nguồn hết hiệu lực làm câu trả lời hiện tại.,high,Lịch Frost & Glow tập 3 thay đổi từ 06/10.,2026-09-01 00:00:00

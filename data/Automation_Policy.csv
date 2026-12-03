@@ -1,0 +1,13 @@
+﻿rule_id,rule_type,condition,action,setting_value,comment
+AUTO001,threshold,confidence >= 0.90 AND low risk AND allowed topic,AUTO_REPLY,0.90,Chỉ có thể tự động đăng khi không bị policy khác chặn.
+AUTO002,review,"topic IN (complaint,payment,refund)",HUMAN_REVIEW,,Kể cả confidence cao cũng cần xét ngữ cảnh.
+AUTO003,escalation,"topic IN (legal,security) OR content indicates personal data leak",ESCALATE,,Chuyển nhóm chuyên trách.
+AUTO004,ignore,spam = true OR irrelevant = true,IGNORE,,Lưu lý do xử lý.
+AUTO005,review,confidence < 0.90 OR evidence stale/missing,HUMAN_REVIEW,0.90,Không phát ngôn thiếu căn cứ.
+AUTO006,retry,publish response HTTP 429,RETRY,3,"Tối đa 3 lần, có backoff và tôn trọng retry-after."
+AUTO007,retry,publish response HTTP 500/502/timeout,RETRY,3,Tránh gửi lặp khi chưa biết kết quả.
+AUTO008,idempotency,same message_id + action already published,IGNORE_DUPLICATE,,Một message không nhận cùng phản hồi hai lần.
+AUTO009,rate_limit,public replies per 60 sec,THROTTLE,30,Giới hạn giả lập 30 phản hồi mỗi phút mỗi platform.
+AUTO010,audit,every routing or publish attempt,LOG,,"Ghi message_id, action, result, reason, timestamp."
+AUTO011,human,reviewer can approve/edit/reject/escalate,HUMAN_REVIEW,,Có trạng thái hàng đợi.
+AUTO012,availability,human queue service window 08:00–22:00 GMT+7,QUEUE,,Ngoài giờ ghi nhận chờ tiếp nhận.
